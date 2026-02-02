@@ -94,12 +94,12 @@
 
 .change.positive {
   background: transparent;
-  color: #52c41a;
+  color: #ff4d4f;
 }
 
 .change.negative {
   background: transparent;
-  color: #ff4d4f;
+  color: #52c41a;
 }
 
 .change.neutral {
