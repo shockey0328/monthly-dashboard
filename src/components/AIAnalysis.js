@@ -17,7 +17,7 @@ const AIAnalysis = ({ currentData, allData, selectedMonth }) => {
   }, [currentData, selectedMonth]);
 
   const testAPI = async () => {
-    const apiKey = process.env.REACT_APP_DEEPSEEK_API_KEY;
+    const apiKey = process.env.REACT_APP_API_KEY;
     
     if (!apiKey || apiKey === 'sk-your-actual-deepseek-api-key-here') {
       setTestResult({
@@ -126,7 +126,7 @@ ${recentData.map(row => `${row.年份 + 2000}年${row.月份}月 - 月活:${row.
         max_tokens: 500
       }, {
         headers: {
-          'Authorization': `Bearer ${process.env.REACT_APP_DEEPSEEK_API_KEY}`,
+          'Authorization': `Bearer ${process.env.REACT_APP_API_KEY}`,
           'Content-Type': 'application/json'
         }
       });
