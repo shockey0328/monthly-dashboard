@@ -5,6 +5,7 @@ import MetricsCards from './components/MetricsCards';
 import TrendCharts from './components/TrendCharts';
 import AIAnalysis from './components/AIAnalysis';
 import BMetrics from './components/BMetrics';
+import OrangeAssistant from './components/OrangeAssistant';
 import './App.css';
 
 function App() {
@@ -141,6 +142,13 @@ function App() {
           selectedMonth={selectedMonth}
         />
       </div>
+      
+      {/* 小橙子AI助手 */}
+      <OrangeAssistant 
+        currentData={getCurrentMonthData()}
+        allData={monthlyData}
+        selectedMonth={selectedMonth}
+      />
     </div>
   );
 }
