@@ -391,7 +391,7 @@ ${enhancedContext}
     <>
       {/* 小橙子图标 */}
       <div className="orange-assistant-icon" onClick={handleOrangeClick}>
-        <img src="/小橙子.png" alt="小橙子AI助手" className="orange-image" />
+        <img src="/orange-assistant.png" alt="小橙子AI助手" className="orange-image" />
         <div className="orange-tooltip">点击与小橙子对话</div>
       </div>
 
@@ -401,7 +401,7 @@ ${enhancedContext}
           <div className="orange-chat-window">
             <div className="orange-chat-header">
               <div className="orange-chat-title">
-                <img src="/小橙子.png" alt="小橙子" className="orange-avatar" />
+                <img src="/orange-assistant.png" alt="小橙子" className="orange-avatar" />
                 <span>小橙子 AI 数据分析助手</span>
               </div>
               <button className="orange-close-btn" onClick={handleClose}>×</button>
@@ -411,7 +411,7 @@ ${enhancedContext}
               {messages.map((message, index) => (
                 <div key={index} className={`orange-message ${message.type}`}>
                   {message.type === 'assistant' && (
-                    <img src="/小橙子.png" alt="小橙子" className="message-avatar" />
+                    <img src="/orange-assistant.png" alt="小橙子" className="message-avatar" />
                   )}
                   <div className="message-content">
                     <div className="message-text">{message.content}</div>
@@ -422,7 +422,7 @@ ${enhancedContext}
               
               {isLoading && (
                 <div className="orange-message assistant">
-                  <img src="/小橙子.png" alt="小橙子" className="message-avatar" />
+                  <img src="/orange-assistant.png" alt="小橙子" className="message-avatar" />
                   <div className="message-content">
                     <div className="typing-indicator">
                       <span></span>
