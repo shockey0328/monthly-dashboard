@@ -16,40 +16,7 @@ const OrangeAssistant = ({ currentData, allData, selectedMonth }) => {
   useEffect(() => {
     console.log('🍊 小橙子组件已加载');
     loadMemory();
-    logGrowthStatus();
   }, []);
-
-  // 记录成长状态
-  const logGrowthStatus = () => {
-    const totalQuestions = userPreferences.totalQuestions || 0;
-    const historyCount = conversationHistory.length;
-    const insightsCount = dataInsights.length;
-    
-    let level = "新手助手";
-    let progress = 10;
-    
-    if (totalQuestions >= 100) {
-      level = "专家助手";
-      progress = 100;
-    } else if (totalQuestions >= 51) {
-      level = "专业助手";
-      progress = 75;
-    } else if (totalQuestions >= 11) {
-      level = "熟悉助手";
-      progress = 40;
-    }
-    
-    console.log(`
-🌱 小橙子成长状态
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-📊 等级: ${level}
-📈 进度: ${progress}%
-💬 总对话: ${totalQuestions}次
-📚 记忆容量: ${historyCount}/20条对话
-🔍 洞察积累: ${insightsCount}/50条
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-    `);
-  };
 
   // 保存对话历史到localStorage
   useEffect(() => {
